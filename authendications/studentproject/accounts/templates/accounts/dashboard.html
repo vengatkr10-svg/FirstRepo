@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+</head>
+<body>
+
+    <h2>Welcome to Student Dashboard!</h2>
+
+    <h3>Hello, {{ request.user.username }}</h3>
+
+    <p>You have successfully logged in.</p>
+
+    <form method="POST" action="{% url 'logout' %}">
+
+        {% csrf_token %}
+
+        <button type="submit">Logout</button>
+
+    </form>
+
+</body>
+</html>

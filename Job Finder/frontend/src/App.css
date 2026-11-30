@@ -1,0 +1,79 @@
+.nav{
+  background-color: blue;
+}
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* header */
+.navbar {
+  padding: 20px ;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  width: 100%;
+  
+}
+.navbar h2 {
+  color: aliceblue;
+  font-weight: bold;
+}
+.navbar a {
+  color: aliceblue;
+  text-decoration: none;
+  margin: 15px;
+  font-weight: 800;
+}
+.btn {
+  background-color: blue;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  padding-right: 15px;
+  padding-left: 15px;
+  color: aliceblue;
+  margin: 5px;
+  cursor: pointer;
+}
+/* hero section */
+.hero{
+margin: 20px;
+text-align: center;
+padding-top: 10px;
+}
+.hero h1{
+  font-size: 45px;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 20px;
+}
+.hero input{
+  margin-top: 1%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  padding-left: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  width: 25%;
+}
+.hero button{
+  margin-top: 15px;
+  padding-left: 12px;
+  padding-right: 15px;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  cursor: pointer;
+  width: 18%;
+  border-radius: 8px;
+  color: white;
+  background-color: blue;
+}
+.register{
+  text-align: center;
+  border-color: aliceblue;
+  background-color: yellow;
+  border: 3px;
+  border-radius: 10px;
+}
+

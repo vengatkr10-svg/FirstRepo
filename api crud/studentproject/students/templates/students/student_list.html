@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student List</title>
+</head>
+<body>
+<h2>Student Management System</h2>
+<a href="{% url 'add_student' %}">Add Student</a>
+<br><br>
+<table border="1" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Email</th>
+        <th>Course</th>
+        <th>Actions</th>
+    </tr>
+    {% for student in students %}
+    <tr>
+        <td>{{ student.id }}</td>
+        <td>{{ student.name }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.course }}</td>
+        <td>
+            <a href="{% url 'update_student' student.id %}">
+                Edit
+            </a>
+            <form method="POST"
+                  action="{% url 'delete_student' student.id %}"
+                  style="display:inline;">
+                {% csrf_token %}
+                <button type="submit">Delete</button>
+        </form>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+</body>
+</html>
